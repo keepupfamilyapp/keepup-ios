@@ -52,10 +52,7 @@ jobs:
             -configuration Release \
             -archivePath "$RUNNER_TEMP/App.xcarchive" \
             -destination "generic/platform=iOS" \
-            CODE_SIGN_STYLE=Manual \
-            DEVELOPMENT_TEAM=TF7N6H2UXW \
-            CODE_SIGN_IDENTITY="Apple Distribution" \
-            PROVISIONING_PROFILE_SPECIFIER="Keep Up App Store" \
+                        CODE_SIGNING_ALLOWED=NO \
             archive
 
       - name: Write export options
