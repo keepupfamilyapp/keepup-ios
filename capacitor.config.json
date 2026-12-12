@@ -1,0 +1,12 @@
+{
+  "appId": "com.keepupfamilyapp.keepup",
+  "appName": "Keep Up",
+  "webDir": "www",
+  "server": {
+    "url": "https://keepupfamilyapp.github.io/Keepup/",
+    "cleartext": false
+  },
+  "ios": {
+    "contentInset": "automatic"
+  }
+}
