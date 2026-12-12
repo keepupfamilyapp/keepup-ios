@@ -47,7 +47,7 @@ jobs:
 
       - name: Build and archive
         run: |
-          xcodebuild -project ios/App/App.xcworkspace \
+          xcodebuild -project ios/App/App.xcodeproj \
             -scheme App \
             -configuration Release \
             -archivePath "$RUNNER_TEMP/App.xcarchive" \
