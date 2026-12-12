@@ -4,3 +4,12 @@ ios/App/build/
 ios/App/DerivedData/
 *.xcuserstate
 .DS_Store
+
+# Signing material - never commit
+*.key
+*.p12
+*.cer
+*.pem
+*.mobileprovision
+*.certSigningRequest
+*_base64.txt
