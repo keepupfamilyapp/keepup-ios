@@ -13,3 +13,5 @@ ios/App/DerivedData/
 *.mobileprovision
 *.certSigningRequest
 *_base64.txt
+
+*.p8
